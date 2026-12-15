@@ -47,13 +47,17 @@ body {
     height: 20px;
 }
 
+#hero-img {
+    width: 100vw;
+}
+
 /* main content */
 .content {
   padding: 10px;
   margin-right: 150px;
 }
 
-header, main, footer {
+main, footer {
     max-width: 1200px;
     margin: auto;
     padding: 0 20px;
