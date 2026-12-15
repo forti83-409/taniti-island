@@ -14,7 +14,7 @@ body {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    background-color: burlywood;
+    background-color: #deb887;
 }
 
 .topnav a {
